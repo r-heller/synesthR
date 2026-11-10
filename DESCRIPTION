@@ -1,6 +1,6 @@
 Package: synesthR
 Title: Generate Synchronized Images and Music from Literary Text
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: person("Raban", "Heller", email = "raban.heller@uni-ulm.de",
     role = c("aut", "cre"))
 Description: Extracts linguistic features from literary text in German, English,
